@@ -1,0 +1,144 @@
+{
+  "name": "FAIZ FADHILLAH",
+  "line1": "INFORMATICS STUDENT",
+  "line2": "CYBERSECURITY & NETWORK ENTHUSIAST",
+  "titles": [
+    [
+      "title-about.svg",
+      "PLAYER 1: ABOUT ME"
+    ],
+    [
+      "title-stack.svg",
+      "INVENTORY: TECH STACK"
+    ],
+    [
+      "title-project.svg",
+      "STAGE 01: FEATURED PROJECT"
+    ],
+    [
+      "title-stats.svg",
+      "HIGH SCORES: GITHUB STATS"
+    ],
+    [
+      "title-maze.svg",
+      "BONUS LEVEL: CONTRIBUTIONS"
+    ],
+    [
+      "title-contact.svg",
+      "CONTINUE? CONNECT WITH ME"
+    ]
+  ],
+  "player": [
+    [
+      "NAME",
+      "FAIZ FADHILLAH",
+      "#FFFF00"
+    ],
+    [
+      "SCHOOL",
+      "ITB - STEI 2025-2029",
+      "#DEDEFF"
+    ],
+    [
+      "QUEST",
+      "PRODUCT MANAGER AT BLOCA",
+      "#FFB852"
+    ],
+    [
+      "SIDE",
+      "CYBER SECURITY INTERN AT BIG BRAINS",
+      "#FFB8FF"
+    ],
+    [
+      "SPEC",
+      "CYBERSECURITY + NETWORKING",
+      "#00FFFF"
+    ],
+    [
+      "WEAPONS",
+      "TYPESCRIPT / PYTHON / JAVA",
+      "#DEDEFF"
+    ]
+  ],
+  "stack": [
+    [
+      "LANGUAGES",
+      [
+        "TYPESCRIPT",
+        "JAVASCRIPT",
+        "PYTHON",
+        "JAVA"
+      ]
+    ],
+    [
+      "FRONTEND",
+      [
+        "REACT",
+        "NEXT.JS",
+        "VITE",
+        "TAILWIND"
+      ]
+    ],
+    [
+      "3D & VISION",
+      [
+        "THREE.JS",
+        "OPENCV",
+        "MEDIAPIPE"
+      ]
+    ],
+    [
+      "BACKEND",
+      [
+        "FASTAPI",
+        "FASTIFY",
+        "WEBSOCKET",
+        "SQLITE"
+      ]
+    ],
+    [
+      "SECURITY",
+      [
+        "SOC",
+        "THREAT DETECTION",
+        "VULN ASSESSMENT"
+      ]
+    ],
+    [
+      "NETWORKING",
+      [
+        "IPV4/IPV6",
+        "SUBNETTING",
+        "LINUX"
+      ]
+    ],
+    [
+      "TEST & OPS",
+      [
+        "SELENIUM",
+        "JUNIT 5",
+        "GIT",
+        "GH ACTIONS",
+        "VERCEL"
+      ]
+    ]
+  ],
+  "project": {
+    "stage": "STAGE 01",
+    "name": "AWASANA",
+    "lines": [
+      "REAL-TIME EMERGENCY MAP FOR INDONESIA",
+      "AUTO DETECTION FROM PUBLIC CCTV (CV)",
+      "TWO-STAGE AI CHECK AGAINST FALSE ALARMS",
+      "DISPATCH FLOW TO THE 112 COMMAND CENTER"
+    ],
+    "tags": [
+      "REACT",
+      "TYPESCRIPT",
+      "FASTAPI",
+      "PYTHON",
+      "OPENCV",
+      "WEBSOCKET"
+    ]
+  }
+}
